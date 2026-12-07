@@ -90,12 +90,15 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apitoolkit Agentic Access](https://apis.io/agentic-access/apitoolkit/apitoolkit-agentic-access/)
+- [APIToolkit (Monoscope) Agentic Access](https://apis.io/agentic-access/apitoolkit/apitoolkit-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
+- [MetricsResponse](https://apis.io/schemas/apitoolkit/apitoolkit-metrics-response/)
+- [MonitorsResponse](https://apis.io/schemas/apitoolkit/apitoolkit-monitors-response/)
+- [SchemaResponse](https://apis.io/schemas/apitoolkit/apitoolkit-schema-response/)
 - [MetricPoint](https://apis.io/schemas/apitoolkit/monoscope-platform-metric-point/)
 - [Monitor](https://apis.io/schemas/apitoolkit/monoscope-platform-monitor/)
 - [SchemaField](https://apis.io/schemas/apitoolkit/monoscope-platform-schema-field/)
@@ -140,37 +143,39 @@ Postman and Open Collection request collections.
 - [Monoscope Platform Metrics Monitors API](https://apis.io/collections/apitoolkit/postman-apitoolkit-monitors-api/)
 - [Monoscope Platform Metrics Schema API](https://apis.io/collections/apitoolkit/postman-apitoolkit-schema-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [APIToolkit (Monoscope) — jsonschema rules](https://apis.io/rules/apitoolkit/apitoolkit-jsonschema-spectral-rules/)
+- [APIToolkit (Monoscope) API Rules](https://apis.io/rules/apitoolkit/apitoolkit-rules/)
 - [APIToolkit (Monoscope) — monoscope platform rules](https://apis.io/rules/apitoolkit/monoscope-platform-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apitoolkit Authentication](https://apis.io/security/apitoolkit/apitoolkit-authentication/)
-- [Apitoolkit Domain Security](https://apis.io/security/apitoolkit/apitoolkit-domain-security/)
+- [APIToolkit (Monoscope) Authentication](https://apis.io/security/apitoolkit/apitoolkit-authentication/)
+- [APIToolkit (Monoscope) Domain Security](https://apis.io/security/apitoolkit/apitoolkit-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Apitoolkit Plans Pricing](https://apis.io/plans/apitoolkit/apitoolkit-plans-pricing/)
+- [APIToolkit (Monoscope) Plans Pricing](https://apis.io/plans/apitoolkit/apitoolkit-plans-pricing/)
+- [APIToolkit (Monoscope) Price Estimates](https://apis.io/plans/apitoolkit/apitoolkit-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apitoolkit Rate Limits](https://apis.io/rate-limits/apitoolkit/apitoolkit-rate-limits/)
+- [APIToolkit (Monoscope) Rate Limits](https://apis.io/rate-limits/apitoolkit/apitoolkit-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apitoolkit Finops](https://apis.io/finops/apitoolkit/apitoolkit-finops/)
+- [APIToolkit (Monoscope) Finops](https://apis.io/finops/apitoolkit/apitoolkit-finops/)
 
 ## Where to find this API
 
@@ -182,6 +187,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://monoscope.tech/docs/api-reference/)
 - [Pricing](https://monoscope.tech/pricing/)
 - [Blog](https://monoscope.tech/blog/)
+- [Terms of service](https://monoscopehq.com/terms-and-conditions/)
+- [Privacy policy](https://monoscopehq.com/privacy-policy/)
 - [GitHub](https://github.com/monoscope-tech)
 - [Status](https://status.monoscope.tech/)
 
